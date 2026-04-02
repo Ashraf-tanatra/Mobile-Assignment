@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDB42B"
+    tools:context=".InformationActivity">
+
+    <TextView
+        android:id="@+id/ratingArea"
+        android:layout_width="179dp"
+        android:layout_height="39dp"
+        android:layout_marginBottom="420dp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.211"
+        app:layout_constraintStart_toEndOf="@+id/priceTXT" />
+
+    <TextView
+        android:id="@+id/priceArea"
+        android:layout_width="179dp"
+        android:layout_height="39dp"
+        android:layout_marginBottom="20dp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/ratingArea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.2"
+        app:layout_constraintStart_toEndOf="@+id/priceTXT" />
+
+    <TextView
+        android:id="@+id/descArea"
+        android:layout_width="179dp"
+        android:layout_height="39dp"
+        android:layout_marginBottom="16dp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/priceArea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.208"
+        app:layout_constraintStart_toEndOf="@+id/descTXT" />
+
+    <TextView
+        android:id="@+id/descTXT"
+        android:layout_width="131dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="16dp"
+        android:text="Description:"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/priceTXT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/modelTXT"
+        app:layout_constraintVertical_bias="0.123" />
+
+    <TextView
+        android:id="@+id/ratingTXT"
+        android:layout_width="131dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="136dp"
+        android:text="Rating:"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/modelTXT"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/priceTXT"
+        android:layout_width="131dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="80dp"
+        android:text="Price:"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/ratingTXT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/modelTXT"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/modelTXT"
+        android:layout_width="131dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="188dp"
+        android:text="Model ID:"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/modelTXT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/modelTXT"
+        android:layout_width="131dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="244dp"
+        android:text="Model Name:"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/modelinfo"
+        android:layout_width="257dp"
+        android:layout_height="63dp"
+        android:layout_marginTop="16dp"
+        android:text="Model Information"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/idArea"
+        android:layout_width="179dp"
+        android:layout_height="39dp"
+        android:layout_marginBottom="16dp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/nameArea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.202"
+        app:layout_constraintStart_toEndOf="@+id/modelTXT"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.968" />
+
+    <TextView
+        android:id="@+id/nameArea"
+        android:layout_width="179dp"
+        android:layout_height="39dp"
+        android:layout_marginBottom="20dp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toTopOf="@+id/descArea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.208"
+        app:layout_constraintStart_toEndOf="@+id/modelTXT" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
